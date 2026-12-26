@@ -18,7 +18,7 @@ hr{margin:48px 0;border:none;border-top:1px solid #ddd;}
 
 <p>Dominoes ("the app") is a dominoes game played against computer opponents or, if you wish, against other people online. The game itself
 works offline, needs no account for offline play and has no analytics. The Android version shows ads from Google AdMob, sells optional extras through Google Play, and lets you optionally sign in with Google Play Games and play online; all of this is described below. The iOS app (from version
-1.6.0) shows ads from Google AdMob and sells optional extras through the App Store; it has no sign-in. The browser version
+1.6.0) shows ads from Google AdMob and sells optional extras through the App Store; from version 1.9.0 it also has optional online play, described below. It has no sign-in with a name or password. The browser version
 contains no ads, no sign-in and collects no data.</p>
 
 <h2>Data we store on your device</h2>
@@ -61,7 +61,7 @@ Google Play; we never receive your card or payment details. Google tells the app
 remembers this on your device so it keeps working offline. A VIP subscription renews automatically until you cancel it in
 Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions. Nothing in the game requires a purchase.</p>
 
-<h2 id="online">Online play (Android, optional)</h2>
+<h2 id="online">Online play (Android; iPhone and iPad from version 1.9.0; optional)</h2>
 <p>Online play is optional and needs an internet connection; everything else works offline. When you open the online section, the app creates
 an anonymous online account on our server: a random device key that stays on your phone and a player ID. We do not ask for your name,
 e-mail address or phone number and there is no Google or Facebook sign-in for it.</p>
@@ -71,7 +71,7 @@ gifts you received, your friends and club, the time you were last online, and th
 Messages go through an automatic filter and are deleted after 90 days. When you first open online play, the app asks for your year of birth. The year stays on your phone; our server receives and keeps only whether you are 16 or older. (Versions before 1.9.0 send the year; the server turns it into this yes/no answer and does not store it.) Chats, gifts and being shown to strangers need the answer &ldquo;16 or older&rdquo;. You can answer later: the app may ask again after 7 days. If you entered the wrong year, write to us to correct it. Without it you can still play online matches and use quick phrases.</p>
 <p>When not enough players are online, computer opponents may fill the empty seats of a match. Other players can see your profile, the messages you
 write in rooms and clubs you join, and the gifts you send. You can report and block any player in the app; reports are reviewed, and accounts that
-break the rules can be muted or banned. The app checks for new messages about every 30 minutes through our own server; no Firebase or other push service is used.</p>
+break the rules can be muted or banned. The Android app checks for new messages about every 30 minutes through our own server. The iPhone and iPad app does not check while it is closed: it only shows reminders that it sets itself on your device (a tournament you signed up for, your time for a move running out). No Firebase or other push service is used. Before your first own message the app shows the rules for talking to people.</p>
 <p>We do not sell this data, do not use it for advertising and do not share it with anyone except the companies that run the service for us: the hosting provider of our server and Cloudflare, through which the traffic passes.</p>
 
 <h3>Playing with people (from version 1.9.0)</h3>
@@ -89,7 +89,7 @@ membership from our server at once. You can also ask us by e-mail at <a href="ma
 
 <p>After deletion we keep only reports about broken rules, which we need to protect other players. Backup copies of the server may still contain deleted data for up to 30 days; they are used only to restore the service after a failure.</p>
 <h2>Permissions</h2>
-<p>The Android version uses internet access (to load ads, for Google Play Games, purchases and online play), the advertising ID permission and, if you allow it, notifications about new online messages, invitations and turns. The game
+<p>The Android version uses internet access (to load ads, for Google Play Games, purchases and online play), the advertising ID permission and, if you allow it, notifications about new online messages, invitations and turns. The iPhone and iPad version asks for notifications only for its own reminders; &ldquo;Add to calendar&rdquo; opens Apple&rsquo;s own window, and the app does not see your calendar. The game
 does not use your location, contacts, camera, microphone or files.</p>
 
 <h2>Children</h2>
@@ -111,7 +111,7 @@ from them. Chats, gifts and being shown to strangers are limited to players aged
 <p>Dominoes («приложение») — игра в домино против компьютерных соперников или, по желанию, против людей онлайн. Сама игра работает
 офлайн, не требует учётной записи для офлайн-игры и не использует аналитику. В Android-версии показывается реклама
 Google AdMob, продаются необязательные дополнения через Google Play, можно по желанию войти в Google Play Игры и играть онлайн; обо всём этом ниже. В приложении для iOS (начиная с версии
-1.6.0) показывается реклама Google AdMob и продаются необязательные дополнения через App Store, входа в нём нет. В версии
+1.6.0) показывается реклама Google AdMob и продаются необязательные дополнения через App Store, а начиная с версии 1.9.0 можно по желанию играть онлайн (подробнее ниже). Входа по имени и паролю в нём нет. В версии
 для браузера рекламы и входа нет, данные не собираются.</p>
 
 <h2>Данные на вашем устройстве</h2>
@@ -153,7 +153,7 @@ Google Play, данные карты и платежа мы не получае�
 это на устройстве, чтобы всё работало и без интернета. Подписка VIP продлевается автоматически, пока вы не отмените её в
 Google Play &rarr; Платежи и подписки &rarr; Подписки. Для игры покупки не нужны.</p>
 
-<h2 id="online-ru">Онлайн-игра (Android, по желанию)</h2>
+<h2 id="online-ru">Онлайн-игра (Android; iPhone и iPad с версии 1.9.0; по желанию)</h2>
 <p>Онлайн-игра необязательна и требует интернета; всё остальное работает офлайн. Когда вы открываете онлайн-раздел, приложение создаёт на нашем сервере
 анонимный онлайн-аккаунт: случайный ключ устройства, который остаётся на телефоне, и идентификатор игрока. Мы не спрашиваем имя, адрес электронной почты
 или номер телефона, входа через Google или Facebook для этого нет.</p>
@@ -163,8 +163,7 @@ Google Play &rarr; Платежи и подписки &rarr; Подписки. �
 автоматический фильтр и удаляются через 90 дней. При первом входе в онлайн приложение спрашивает год рождения. Сам год остаётся на телефоне, а наш сервер получает и хранит только ответ, исполнилось ли вам 16 лет. (Версии до 1.9.0 отправляют год; сервер превращает его в ответ «да/нет» и не хранит.) Чаты, подарки и показ незнакомым людям доступны только с 16 лет. Ответить можно позже: приложение может спросить снова через 7 дней. Если вы ошиблись годом, напишите нам, и мы исправим. Без этого можно играть онлайн-матчи и пользоваться быстрыми фразами.</p>
 <p>Если онлайн игроков не хватает, свободные места в матче могут занимать компьютерные соперники. Другие игроки видят ваш профиль, сообщения в
 комнатах и клубах, куда вы вступили, и подарки, которые вы отправили. В приложении можно пожаловаться на игрока и заблокировать его; жалобы
-рассматриваются, а аккаунты, нарушающие правила, могут быть заглушены или заблокированы. Приложение примерно раз в 30 минут проверяет новые сообщения через
-наш собственный сервер; Firebase и другие push-сервисы не используются.</p>
+рассматриваются, а аккаунты, нарушающие правила, могут быть заглушены или заблокированы. Android-версия примерно раз в 30 минут проверяет новые сообщения через наш собственный сервер. Версия для iPhone и iPad, пока она закрыта, ничего не проверяет: она показывает только напоминания, которые сама ставит на вашем устройстве (турнир, на который вы записались; заканчивается время на ход). Firebase и другие push-службы не используются. Перед первым вашим сообщением приложение показывает правила общения.</p>
 <p>Мы не продаём эти данные, не используем их для рекламы и не передаём никому, кроме компаний, которые обеспечивают работу службы: хостинг-провайдера нашего сервера и Cloudflare, через которую проходит трафик.</p>
 
 <h3>Игра с людьми (с версии 1.9.0)</h3>
@@ -183,7 +182,7 @@ Google Play &rarr; Платежи и подписки &rarr; Подписки. �
 
 <p>После удаления остаются только жалобы на нарушения правил: они нужны, чтобы защищать других игроков. В резервных копиях сервера удалённые данные могут оставаться до 30 дней; копии нужны только для восстановления после сбоя.</p>
 <h2>Разрешения</h2>
-<p>Android-версия использует доступ в интернет (для загрузки рекламы, Google Play Игр, покупок и онлайн-игры), разрешение на рекламный идентификатор и, если вы разрешите, уведомления о новых сообщениях, приглашениях и ходах. Игра не использует геолокацию, контакты, камеру, микрофон и файлы.</p>
+<p>Android-версия использует доступ в интернет (для загрузки рекламы, Google Play Игр, покупок и онлайн-игры), разрешение на рекламный идентификатор и, если вы разрешите, уведомления о новых сообщениях, приглашениях и ходах. Версия для iPhone и iPad просит разрешение на уведомления только для собственных напоминаний; «Добавить в календарь» открывает окно Apple, ваш календарь приложению не виден. Игра не использует геолокацию, контакты, камеру, микрофон и файлы.</p>
 
 <h2>Дети</h2>
 <p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем личную
